@@ -38,10 +38,10 @@
 
         <!-- Runtime -->
 
-        <spring.boot.version>3.5.16</spring.boot.version>
-        <spring.boot.admin.version>3.5.11</spring.boot.admin.version>
-        <spring.ai.version>1.1.8</spring.ai.version>
-        <springdoc.openapi.version>2.10.1</springdoc.openapi.version>
+        <spring.boot.version>4.2.1</spring.boot.version>
+        <spring.boot.admin.version>4.2.0</spring.boot.admin.version>
+        <spring.ai.version>2.1.1</spring.ai.version>
+        <springdoc.openapi.version>3.3.1</springdoc.openapi.version>
 
         <thymeleaf.version>3.1.5.RELEASE</thymeleaf.version>
 
@@ -135,7 +135,7 @@
                         <!-- Specific packages -->
                         <rules>
                             <!-- From Base Module -->
-                            <rule>
+                            <!--rule>
                                 <groupId>com.squareup.okhttp3</groupId>
                                 <ignoreVersions>
                                     <ignoreVersion>
@@ -223,9 +223,9 @@
                                         <version>8.*</version>
                                     </ignoreVersion>
                                 </ignoreVersions>
-                            </rule>
+                            </rule-->
                             <!-- From Frameworks Module -->
-                            <rule>
+                            <!--rule>
                                 <groupId>org.hibernate.orm</groupId>
                                 <ignoreVersions>
                                     <ignoreVersion>
@@ -302,9 +302,9 @@
                                         <version>6.*</version>
                                     </ignoreVersion>
                                 </ignoreVersions>
-                            </rule>
+                            </rule-->
                             <!-- From Spring Module -->
-                            <rule>
+                            <!--rule>
                                 <groupId>org.springframework.boot</groupId>
                                 <ignoreVersions>
                                     <ignoreVersion>
@@ -395,7 +395,7 @@
                                         <version>3.*</version>
                                     </ignoreVersion>
                                 </ignoreVersions>
-                            </rule>
+                            </rule-->
                         </rules>
                     </ruleSet>
                 </configuration>
